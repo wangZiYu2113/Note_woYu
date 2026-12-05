@@ -2,5 +2,6 @@
   "showLineNumber": false,
   "alwaysUpdateLinks": true,
   "promptDelete": false,
-  "readableLineLength": true
+  "readableLineLength": true,
+  "trashOption": "local"
 }
